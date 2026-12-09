@@ -28,7 +28,8 @@ jobs:
         run: npm run lint
       - name: Pruebas Jest y cobertura de PersonaService
         run: npm test -- --runInBand --coverage --collectCoverageFrom=src/persona/persona.service.ts --runTestsByPath src/persona/persona.service.spec.ts
-      
+      - name: Pruebas unitarias y covertura de rol
+        run: npm run test:unit:rol -- --coverage --collectCoverageFrom=src/rol/rol.service.ts
       - name: Compilar backend NestJS
         run: npm run build
       - name: Guardar reporte de cobertura
